@@ -1,0 +1,16 @@
+{
+  "experiment": "Experiment 1",
+  "positive_label_level": "character",
+  "average_positives_per_anchor": 3.0,
+  "zero_positive_anchor_percent": 0.0,
+  "valid_anchors_contributing_to_supcon": 10112,
+  "zero_positive_anchors": 0,
+  "total_training_batches": 79,
+  "total_training_samples": 10234,
+  "sampled_training_batches_per_epoch": 79,
+  "sampled_training_samples_per_epoch": 10112,
+  "classes_per_batch": 32,
+  "images_per_class": 4,
+  "batch_size": 128,
+  "sampler_seed": 44
+}

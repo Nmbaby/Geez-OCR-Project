@@ -1,0 +1,13 @@
+{
+  "experiment": "Experiment 3",
+  "seed": 44,
+  "normalization_mean": [
+    0.9239876866340637
+  ],
+  "normalization_std": [
+    0.13193045556545258
+  ],
+  "split_manifest": "/kaggle/input/datasets/nmbaby/dataset4/split_manifest.json",
+  "test_top1_accuracy": 80.33613445378151,
+  "test_samples": 1190
+}
